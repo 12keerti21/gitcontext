@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "buildCommand": "cd web && npm install && npm run build",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index.py" }
+  ]
+}
