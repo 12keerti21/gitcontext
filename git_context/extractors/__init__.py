@@ -10,7 +10,10 @@ def get_extractor(language: str | None) -> BaseExtractor:
         case "python":
             from git_context.extractors.python_ext import PythonExtractor
             return PythonExtractor()
-        case "javascript" | "typescript":
+        case "typescript":
+            from git_context.extractors.typescript_ext import TypeScriptExtractor
+            return TypeScriptExtractor()
+        case "javascript":
             from git_context.extractors.javascript_ext import JavaScriptExtractor
             return JavaScriptExtractor()
         case "rust":
